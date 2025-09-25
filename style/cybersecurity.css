@@ -1,0 +1,184 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+}
+
+/* Navbar Brand Styling */
+.navbar-brand img {
+    height: 50px;  /* Thoda chhota size */
+    max-width: 100%;
+}
+
+
+.content-section {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 200px 0;
+    font-size: 40px;
+    clip-path: ellipse(100% 90% at 50% 0%);
+}    
+
+
+
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+}
+.card {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    text-align: left;
+    transition: transform 0.3s ease-in-out;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card h2 {
+    font-size: 22px;
+    margin-top: 15px;
+    color: #333;
+}
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin: 5px 0;
+}
+.bold {
+    font-weight: bold;
+    color: #222;
+}
+
+
+/* Card Container */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Cards */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 350px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Image */
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+/* Card Content */
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/* Footer Styling */
+.footer {
+    background: black;
+    color: white;
+    padding: 40px 0;
+    font-size: 14px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.footer h5, .footer h6 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.footer ul li a:hover {
+    color: #f7941d;
+}
+
+/* Social Media Icons */
+.social-icon {
+    font-size: 20px;
+    color: white;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.social-icon:hover {
+    color: #f7941d;
+    transform: scale(1.2);
+}
+
+/* Address Icon */
+.fa-map-marker-alt {
+    color: #f7941d;
+    margin-right: 5px;
+}
+/* Copyright Section */
+.footer .border-top {
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    padding-top: 15px;
+    font-size: 13px;
+}

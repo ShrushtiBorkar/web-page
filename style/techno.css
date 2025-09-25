@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:white;
+    color: black;
+
+}
+
+
+.navbar-brand img {
+    height: 60px; 
+    max-width: 100%; 
+    margin-right: 400px;
+}
+
+.technologies {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 200px 0;
+    font-size: 30px;
+    clip-path: ellipse(100% 90% at 50% 0%);
+    display: block; /* Ensure it's not hidden */
+}
+
+
+#application-server {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding: 50px;
+    margin-top: 50px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    
+}
+
+#application-server .text {
+    width: 50%;
+    padding-right: 20px;
+}
+
+#application-server .image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+#application-server:hover .image img {
+    transform: scale(0.9);
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding: 50px;
+    margin: 50px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 1000px;
+    gap: 30px;
+}
+.text {
+    width: 50%;
+    padding-right: 20px;
+}
+.image img {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+.section:hover .image img {
+    transform: scale(0.9);
+}
+.content-container {
+    display: flex;
+    align-items: center;  /* Vertical alignment ke liye */
+    justify-content: space-between; /* Text aur image ke beech space */
+    flex-wrap: wrap; /* Responsive layout ke liye */
+    gap: 20px; /* Thoda gap dene ke liye */
+    padding: 50px;
+    margin: 50px auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 1000px;
+    gap: 30px;
+}
+
+.text-content {
+    flex: 1; /* Text ko jitna space chahiye utna le lega */
+    min-width: 300px;/* Small screens par bhi readable rahe */
+    width: 50%;
+}
+
+.image img {
+    width: 100%; /* Image full width le */
+    max-width: 500px; /* Image ka max width limit */
+    height: 100%; /* Aspect ratio maintain rahe */
+    border-radius: 20px; /* Rounded corners ke liye */
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2); /* Shadow effect */
+}
+.content-container:hover .image img {
+    transform: scale(0.9);
+}
+
+
+.footer {
+    background: black;
+    color: white;
+    font-size: 14px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.footer h5, .footer h6 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+footer ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.footer ul li a:hover {
+    color: #f7941d;
+}
+
+/* Social Media Icons */
+.social-icon {
+    font-size: 20px;
+    color: white;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.social-icon:hover {
+    color: #f7941d;
+    transform: scale(1.2);
+}
+
+/* Address Icon */
+.fa-map-marker-alt {
+    color: #f7941d;
+    margin-right: 5px;
+}
+
+/* Copyright Section */
+.footer .border-top {
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
